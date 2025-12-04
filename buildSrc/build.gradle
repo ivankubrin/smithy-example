@@ -1,0 +1,21 @@
+plugins {
+    id 'groovy-gradle-plugin'
+}
+
+repositories {
+    gradlePluginPortal()
+    mavenCentral()
+}
+
+dependencies {
+    implementation 'com.disneystreaming.smithy4s:smithy4s-codegen_2.13:0.18.43'
+}
+
+gradlePlugin {
+    plugins {
+        smithy4s {
+            id = 'smithy4s'
+            implementationClass = 'Smithy4sCodeGenerationPlugin'
+        }
+    }
+}

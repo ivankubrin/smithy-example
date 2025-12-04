@@ -1,0 +1,10 @@
+{
+  "version": "1.0",
+  "sources": ["model"],
+  "plugins": {
+    "typescript-codegen": {
+      "package": "@monitoring-object-type-service/client",
+      "packageVersion": "0.0.1"
+    }
+  }
+}
